@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="820px" height="370px" viewBox="0 0 820 370" content="&lt;mxfile host=&quot;Electron&quot; modified=&quot;2026-12-08T12:20:00.000Z&quot; agent=&quot;Drawio-Knowledge-Library&quot; version=&quot;24.7.0&quot; type=&quot;device&quot;&gt;
+  &lt;diagram id=&quot;02-drawio-basics-practice&quot; name=&quot;02-drawio-basics-practice&quot;&gt;
+    &lt;mxGraphModel dx=&quot;820&quot; dy=&quot;370&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;820&quot; pageHeight=&quot;370&quot; background=&quot;#ffffff&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;title_2&quot; value=&quot;Draw.io Desktop Basics Practice&amp;lt;br&amp;gt;Try selecting shapes, changing Style/Fill, dragging labels, and exporting .drawio.svg&quot; style=&quot;text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=1;fontColor=#0f172a;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;20&quot; y=&quot;12&quot; width=&quot;780&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_3&quot; value=&quot;Main Processing Pipeline (Container / Group)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#64748b;fontColor=#0f172a;fontSize=13;dashed=1;fontStyle=1;verticalAlign=top;spacingTop=6;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;82&quot; width=&quot;740&quot; height=&quot;175&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_4&quot; value=&quot;1. Read Input&amp;lt;br&amp;gt;(General: Rounded Rect)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#2563eb;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;box_3&quot;&gt;
+          &lt;mxGeometry x=&quot;35&quot; y=&quot;58&quot; width=&quot;175&quot; height=&quot;76&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_5&quot; value=&quot;2. Parse Input&amp;lt;br&amp;gt;(Try changing Fill color!)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;box_3&quot;&gt;
+          &lt;mxGeometry x=&quot;282&quot; y=&quot;58&quot; width=&quot;175&quot; height=&quot;76&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_6&quot; value=&quot;3. Render Result&amp;lt;br&amp;gt;(Align: Middle / Distribute)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;box_3&quot;&gt;
+          &lt;mxGeometry x=&quot;530&quot; y=&quot;58&quot; width=&quot;175&quot; height=&quot;76&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_7&quot; value=&quot;raw text&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;box_4&quot; target=&quot;box_5&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_8&quot; value=&quot;parsed data&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;box_5&quot; target=&quot;box_6&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_9&quot; value=&quot;Solid + Classic Arrow&amp;lt;br&amp;gt;Direct execution / flow&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;fontColor=#0f172a;fontSize=11;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;40&quot; y=&quot;282&quot; width=&quot;230&quot; height=&quot;58&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_10&quot; value=&quot;Dashed + Open Arrow&amp;lt;br&amp;gt;Optional / event / dependency&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#ffffff;strokeColor=#cbd5e1;fontColor=#0f172a;fontSize=11;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;295&quot; y=&quot;282&quot; width=&quot;230&quot; height=&quot;58&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_11&quot; value=&quot;Export Tip&amp;lt;br&amp;gt;SVG + Include a copy of my diagram&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=11;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;550&quot; y=&quot;282&quot; width=&quot;230&quot; height=&quot;58&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;">
+  <rect x="0" y="0" width="820" height="370" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <!-- containers -->
+  <rect x="40" y="82" width="740" height="175" rx="10" ry="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.6" stroke-dasharray="6,4" />
+<text x="410.0" y="102.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="410.0" dy="0">Main Processing Pipeline (Container / Group)</tspan></text>
+  <!-- shapes -->
+  <rect x="75" y="140" width="175" height="76" rx="10" ry="10" fill="#dbeafe" stroke="#2563eb" stroke-width="1.6" />
+<text x="162.5" y="171.9" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="162.5" dy="0">1. Read Input</tspan><tspan x="162.5" dy="17.2">(General: Rounded Rect)</tspan></text>
+  <rect x="322" y="140" width="175" height="76" rx="10" ry="10" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" />
+<text x="409.5" y="171.9" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="409.5" dy="0">2. Parse Input</tspan><tspan x="409.5" dy="17.2">(Try changing Fill color!)</tspan></text>
+  <rect x="570" y="140" width="175" height="76" rx="10" ry="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.6" />
+<text x="657.5" y="171.9" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="657.5" dy="0">3. Render Result</tspan><tspan x="657.5" dy="17.2">(Align: Middle / Distribute)</tspan></text>
+  <rect x="40" y="282" width="230" height="58" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6" />
+<text x="155.0" y="305.8" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="155.0" dy="0">Solid + Classic Arrow</tspan><tspan x="155.0" dy="14.5">Direct execution / flow</tspan></text>
+  <rect x="295" y="282" width="230" height="58" rx="6" ry="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.6" />
+<text x="410.0" y="305.8" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="410.0" dy="0">Dashed + Open Arrow</tspan><tspan x="410.0" dy="14.5">Optional / event / dependency</tspan></text>
+  <rect x="550" y="282" width="230" height="58" rx="6" ry="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6" />
+<text x="665.0" y="305.8" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="665.0" dy="0">Export Tip</tspan><tspan x="665.0" dy="14.5">SVG + Include a copy of my diagram</tspan></text>
+  <!-- edges -->
+  <polyline points="250.0,178.0 322.0,178.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="322.0,178.0 311.0,183.5 311.0,172.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="497.0,178.0 570.0,178.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="570.0,178.0 559.0,183.5 559.0,172.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <!-- labels -->
+  <text x="410.0" y="33.2" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="410.0" dy="0">Draw.io Desktop Basics Practice</tspan></text>
+  <text x="410.0" y="52.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#64748b"><tspan x="410.0" dy="0">Try selecting shapes, changing Style/Fill, dragging labels, and exporting .drawio.svg</tspan></text>
+  <rect x="251.2" y="152.0" width="69.6" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="286.0" y="164.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="286.0" dy="0">raw text</tspan></text>
+  <rect x="488.4" y="152.0" width="91.2" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="534.0" y="164.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="534.0" dy="0">parsed data</tspan></text>
+</svg>

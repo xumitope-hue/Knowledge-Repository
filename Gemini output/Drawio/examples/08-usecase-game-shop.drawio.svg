@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="880px" height="500px" viewBox="0 0 880 500" content="&lt;mxfile host=&quot;Electron&quot; modified=&quot;2026-12-08T12:20:00.000Z&quot; agent=&quot;Drawio-Knowledge-Library&quot; version=&quot;24.7.0&quot; type=&quot;device&quot;&gt;
+  &lt;diagram id=&quot;08-usecase-game-shop&quot; name=&quot;08-usecase-game-shop&quot;&gt;
+    &lt;mxGraphModel dx=&quot;880&quot; dy=&quot;500&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;880&quot; pageHeight=&quot;500&quot; background=&quot;#ffffff&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;title_2&quot; value=&quot;Use Case Diagram: In-Game Shop System&amp;lt;br&amp;gt;Actors stay outside the system boundary  |  &amp;lt;&amp;lt;include&amp;gt;&amp;gt; = mandatory  |  &amp;lt;&amp;lt;extend&amp;gt;&amp;gt; = optional&quot; style=&quot;text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=1;fontColor=#0f172a;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;20&quot; y=&quot;12&quot; width=&quot;840&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_3&quot; value=&quot;In-Game Shop System&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#f8fafc;strokeColor=#475569;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=top;spacingTop=6;strokeWidth=2.0;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;205&quot; y=&quot;76&quot; width=&quot;470&quot; height=&quot;390&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;actor_4&quot; value=&quot;Player&quot; style=&quot;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#0f172a;fontStyle=1;fontSize=13;strokeWidth=1.8;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;155&quot; width=&quot;40&quot; height=&quot;66&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;actor_5&quot; value=&quot;Admin&quot; style=&quot;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#0f172a;fontStyle=1;fontSize=13;strokeWidth=1.8;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;75&quot; y=&quot;345&quot; width=&quot;40&quot; height=&quot;66&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;actor_6&quot; value=&quot;PaymentGateway&quot; style=&quot;shape=umlActor;verticalLabelPosition=bottom;verticalAlign=top;html=1;outlineConnect=0;fillColor=#ffedd5;strokeColor=#c2410c;fontColor=#0f172a;fontStyle=1;fontSize=13;strokeWidth=1.8;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;765&quot; y=&quot;200&quot; width=&quot;40&quot; height=&quot;66&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_7&quot; value=&quot;Browse Items&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;245&quot; y=&quot;118&quot; width=&quot;175&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_8&quot; value=&quot;Purchase Item&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;245&quot; y=&quot;205&quot; width=&quot;175&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_9&quot; value=&quot;View Purchase&amp;lt;br&amp;gt;History&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#eff6ff;strokeColor=#2563eb;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;245&quot; y=&quot;292&quot; width=&quot;175&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_10&quot; value=&quot;Verify Balance&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;485&quot; y=&quot;140&quot; width=&quot;165&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_11&quot; value=&quot;Apply Coupon&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;485&quot; y=&quot;275&quot; width=&quot;165&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;uc_12&quot; value=&quot;Manage Catalog&amp;lt;br&amp;gt;&amp;amp; Price&quot; style=&quot;ellipse;whiteSpace=wrap;html=1;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#0f172a;fontSize=12;fontStyle=1;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;245&quot; y=&quot;385&quot; width=&quot;195&quot; height=&quot;54&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_13&quot; value=&quot;&quot; style=&quot;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;actor_4&quot; target=&quot;uc_7&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_14&quot; value=&quot;&quot; style=&quot;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;actor_4&quot; target=&quot;uc_8&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_15&quot; value=&quot;&quot; style=&quot;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;actor_4&quot; target=&quot;uc_9&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_16&quot; value=&quot;&quot; style=&quot;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;actor_5&quot; target=&quot;uc_12&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_17&quot; value=&quot;&quot; style=&quot;jettySize=auto;html=1;startArrow=none;endArrow=none;strokeColor=#c2410c;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;uc_8&quot; target=&quot;actor_6&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_18&quot; value=&quot;&amp;lt;&amp;lt;include&amp;gt;&amp;gt;&quot; style=&quot;jettySize=auto;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;endSize=10;strokeColor=#15803d;strokeWidth=1.6;fontColor=#15803d;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;uc_8&quot; target=&quot;uc_10&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_19&quot; value=&quot;&amp;lt;&amp;lt;extend&amp;gt;&amp;gt;&quot; style=&quot;jettySize=auto;html=1;dashed=1;startArrow=none;endArrow=open;endFill=0;endSize=10;strokeColor=#b45309;strokeWidth=1.6;fontColor=#b45309;fontSize=11;labelBackgroundColor=#ffffff;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;uc_11&quot; target=&quot;uc_8&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;">
+  <rect x="0" y="0" width="880" height="500" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <!-- containers -->
+  <rect x="205" y="76" width="470" height="390" rx="10" ry="10" fill="#f8fafc" stroke="#475569" stroke-width="2.0" />
+<text x="440.0" y="96.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="440.0" dy="0">In-Game Shop System</tspan></text>
+  <!-- shapes -->
+  <circle cx="95.0" cy="166" r="10" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.8" />
+<line x1="95.0" y1="176" x2="95.0" y2="199" stroke="#1d4ed8" stroke-width="1.8" />
+<line x1="79.0" y1="184" x2="111.0" y2="184" stroke="#1d4ed8" stroke-width="1.8" />
+<line x1="95.0" y1="199" x2="82.0" y2="219" stroke="#1d4ed8" stroke-width="1.8" />
+<line x1="95.0" y1="199" x2="108.0" y2="219" stroke="#1d4ed8" stroke-width="1.8" />
+<text x="95.0" y="239.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="95.0" dy="0">Player</tspan></text>
+  <circle cx="95.0" cy="356" r="10" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.8" />
+<line x1="95.0" y1="366" x2="95.0" y2="389" stroke="#7e22ce" stroke-width="1.8" />
+<line x1="79.0" y1="374" x2="111.0" y2="374" stroke="#7e22ce" stroke-width="1.8" />
+<line x1="95.0" y1="389" x2="82.0" y2="409" stroke="#7e22ce" stroke-width="1.8" />
+<line x1="95.0" y1="389" x2="108.0" y2="409" stroke="#7e22ce" stroke-width="1.8" />
+<text x="95.0" y="429.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="95.0" dy="0">Admin</tspan></text>
+  <circle cx="785.0" cy="211" r="10" fill="#ffedd5" stroke="#c2410c" stroke-width="1.8" />
+<line x1="785.0" y1="221" x2="785.0" y2="244" stroke="#c2410c" stroke-width="1.8" />
+<line x1="769.0" y1="229" x2="801.0" y2="229" stroke="#c2410c" stroke-width="1.8" />
+<line x1="785.0" y1="244" x2="772.0" y2="264" stroke="#c2410c" stroke-width="1.8" />
+<line x1="785.0" y1="244" x2="798.0" y2="264" stroke="#c2410c" stroke-width="1.8" />
+<text x="785.0" y="284.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="785.0" dy="0">PaymentGateway</tspan></text>
+  <ellipse cx="332.5" cy="145.0" rx="87.5" ry="27.0" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6" />
+<text x="332.5" y="147.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="332.5" dy="0">Browse Items</tspan></text>
+  <ellipse cx="332.5" cy="232.0" rx="87.5" ry="27.0" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6" />
+<text x="332.5" y="234.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="332.5" dy="0">Purchase Item</tspan></text>
+  <ellipse cx="332.5" cy="319.0" rx="87.5" ry="27.0" fill="#eff6ff" stroke="#2563eb" stroke-width="1.6" />
+<text x="332.5" y="313.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="332.5" dy="0">View Purchase</tspan><tspan x="332.5" dy="15.8">History</tspan></text>
+  <ellipse cx="567.5" cy="167.0" rx="82.5" ry="27.0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" />
+<text x="567.5" y="169.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="567.5" dy="0">Verify Balance</tspan></text>
+  <ellipse cx="567.5" cy="302.0" rx="82.5" ry="27.0" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6" />
+<text x="567.5" y="304.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="567.5" dy="0">Apply Coupon</tspan></text>
+  <ellipse cx="342.5" cy="412.0" rx="97.5" ry="27.0" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.6" />
+<text x="342.5" y="406.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#1e293b"><tspan x="342.5" dy="0">Manage Catalog</tspan><tspan x="342.5" dy="15.8">&amp; Price</tspan></text>
+  <!-- edges -->
+  <polyline points="115.0,185.0 245.0,145.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="115.0,195.0 245.0,232.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="115.0,210.0 245.0,319.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="115.0,385.0 245.0,412.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="420.0,232.0 765.0,232.0" fill="none" stroke="#c2410c" stroke-width="1.6" stroke-linejoin="round" />
+  <polyline points="406.0,216.0 489.0,174.0" fill="none" stroke="#15803d" stroke-width="1.6" stroke-dasharray="6,4" stroke-linejoin="round" />
+<polyline points="482.6,183.4 489.0,174.0 477.6,173.6" fill="none" stroke="#15803d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <polyline points="489.0,294.0 406.0,248.0" fill="none" stroke="#b45309" stroke-width="1.6" stroke-dasharray="6,4" stroke-linejoin="round" />
+<polyline points="417.4,248.0 406.0,248.0 412.1,257.7" fill="none" stroke="#b45309" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" />
+  <!-- labels -->
+  <text x="440.0" y="33.2" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="440.0" dy="0">Use Case Diagram: In-Game Shop System</tspan></text>
+  <text x="440.0" y="52.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#64748b"><tspan x="440.0" dy="0">Actors stay outside the system boundary  |  &lt;&lt;include&gt;&gt; = mandatory  |  &lt;&lt;extend&gt;&gt; = optional</tspan></text>
+  <rect x="399.4" y="170.0" width="91.2" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="445.0" y="182.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#15803d"><tspan x="445.0" dy="0">&lt;&lt;include&gt;&gt;</tspan></text>
+  <rect x="413.0" y="276.0" width="84.0" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="455.0" y="288.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#b45309"><tspan x="455.0" dy="0">&lt;&lt;extend&gt;&gt;</tspan></text>
+</svg>

@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" version="1.1" width="720px" height="760px" viewBox="0 0 720 760" content="&lt;mxfile host=&quot;Electron&quot; modified=&quot;2026-12-08T12:20:00.000Z&quot; agent=&quot;Drawio-Knowledge-Library&quot; version=&quot;24.7.0&quot; type=&quot;device&quot;&gt;
+  &lt;diagram id=&quot;03-flowchart-turn-click&quot; name=&quot;03-flowchart-turn-click&quot;&gt;
+    &lt;mxGraphModel dx=&quot;720&quot; dy=&quot;760&quot; grid=&quot;1&quot; gridSize=&quot;10&quot; guides=&quot;1&quot; tooltips=&quot;1&quot; connect=&quot;1&quot; arrows=&quot;1&quot; fold=&quot;1&quot; page=&quot;1&quot; pageScale=&quot;1&quot; pageWidth=&quot;720&quot; pageHeight=&quot;760&quot; background=&quot;#ffffff&quot; math=&quot;0&quot; shadow=&quot;0&quot;&gt;
+      &lt;root&gt;
+        &lt;mxCell id=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;1&quot; parent=&quot;0&quot; /&gt;
+        &lt;mxCell id=&quot;title_2&quot; value=&quot;Flowchart: Turn-Based Board Click Selection&amp;lt;br&amp;gt;Standard Flowchart shapes: Terminator, Data I/O, Decision, Process, Predefined Process&quot; style=&quot;text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=17;fontStyle=1;fontColor=#0f172a;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;20&quot; y=&quot;12&quot; width=&quot;680&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_3&quot; value=&quot;Start (Player Turn)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;arcSize=50;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;165&quot; y=&quot;76&quot; width=&quot;210&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;io_4&quot; value=&quot;Wait for Left Mouse Click&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=18;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#0f172a;fontSize=12;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;145&quot; y=&quot;158&quot; width=&quot;250&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;dec_5&quot; value=&quot;TryGetMouseCell()&amp;lt;br&amp;gt;valid board cell?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=12;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;140&quot; y=&quot;246&quot; width=&quot;260&quot; height=&quot;82&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;dec_6&quot; value=&quot;Own unit on&amp;lt;br&amp;gt;this cell?&quot; style=&quot;rhombus;whiteSpace=wrap;html=1;fillColor=#fef9c3;strokeColor=#ca8a04;fontColor=#0f172a;fontSize=12;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;140&quot; y=&quot;368&quot; width=&quot;260&quot; height=&quot;82&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_7&quot; value=&quot;Ignore Click&amp;lt;br&amp;gt;(No Selection)&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#fee2e2;strokeColor=#dc2626;fontColor=#0f172a;fontSize=12;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;470&quot; y=&quot;384&quot; width=&quot;195&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_8&quot; value=&quot;Select Unit&quot; style=&quot;rounded=0;whiteSpace=wrap;html=1;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;165&quot; y=&quot;490&quot; width=&quot;210&quot; height=&quot;48&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;sub_9&quot; value=&quot;Calculate Walkable Range&quot; style=&quot;shape=process;whiteSpace=wrap;html=1;backgroundOutline=1;size=0.08;fillColor=#dcfce7;strokeColor=#15803d;fontColor=#0f172a;fontSize=12;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;145&quot; y=&quot;574&quot; width=&quot;250&quot; height=&quot;50&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;io_10&quot; value=&quot;Highlight Reachable Tiles&quot; style=&quot;shape=parallelogram;perimeter=parallelogramPerimeter;whiteSpace=wrap;html=1;fixedSize=1;size=18;fillColor=#f3e8ff;strokeColor=#7e22ce;fontColor=#0f172a;fontSize=12;strokeWidth=1.6;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;145&quot; y=&quot;656&quot; width=&quot;250&quot; height=&quot;46&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;box_11&quot; value=&quot;End (Ready to Move)&quot; style=&quot;rounded=1;whiteSpace=wrap;html=1;fillColor=#dbeafe;strokeColor=#1d4ed8;fontColor=#0f172a;fontSize=13;fontStyle=1;verticalAlign=middle;strokeWidth=1.6;arcSize=50;&quot; vertex=&quot;1&quot; parent=&quot;1&quot;&gt;
+          &lt;mxGeometry x=&quot;470&quot; y=&quot;657&quot; width=&quot;195&quot; height=&quot;44&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_12&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;box_3&quot; target=&quot;io_4&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_13&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;io_4&quot; target=&quot;dec_5&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_14&quot; value=&quot;Yes&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#15803d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;dec_5&quot; target=&quot;dec_6&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_15&quot; value=&quot;Yes&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#15803d;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;dec_6&quot; target=&quot;box_8&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_16&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;box_8&quot; target=&quot;sub_9&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_17&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;sub_9&quot; target=&quot;io_10&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_18&quot; value=&quot;&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#0f172a;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;io_10&quot; target=&quot;box_11&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_19&quot; value=&quot;No (Outside board)&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#b91c1c;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;dec_5&quot; target=&quot;io_4&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;568&quot; y=&quot;287&quot; /&gt;
+              &lt;mxPoint x=&quot;568&quot; y=&quot;183&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_20&quot; value=&quot;No&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#b91c1c;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;dec_6&quot; target=&quot;box_7&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot; /&gt;
+        &lt;/mxCell&gt;
+        &lt;mxCell id=&quot;edge_21&quot; value=&quot;Retry&quot; style=&quot;edgeStyle=orthogonalEdgeStyle;rounded=1;orthogonalLoop=1;jettySize=auto;html=1;startArrow=none;endArrow=classic;endFill=1;strokeColor=#334155;strokeWidth=1.6;fontColor=#64748b;fontSize=11;labelBackgroundColor=#ffffff;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;&quot; edge=&quot;1&quot; parent=&quot;1&quot; source=&quot;box_7&quot; target=&quot;io_4&quot;&gt;
+          &lt;mxGeometry relative=&quot;1&quot; as=&quot;geometry&quot;&gt;
+            &lt;Array as=&quot;points&quot;&gt;
+              &lt;mxPoint x=&quot;692&quot; y=&quot;409&quot; /&gt;
+              &lt;mxPoint x=&quot;692&quot; y=&quot;183&quot; /&gt;
+            &lt;/Array&gt;
+          &lt;/mxGeometry&gt;
+        &lt;/mxCell&gt;
+      &lt;/root&gt;
+    &lt;/mxGraphModel&gt;
+  &lt;/diagram&gt;
+&lt;/mxfile&gt;">
+  <rect x="0" y="0" width="720" height="760" fill="#ffffff" stroke="#e2e8f0" stroke-width="1" />
+  <!-- shapes -->
+  <rect x="165" y="76" width="210" height="44" rx="22" ry="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6" />
+<text x="270.0" y="100.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Start (Player Turn)</tspan></text>
+  <polygon points="163,158 395,158 377,208 145,208" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.6" />
+<text x="270.0" y="185.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Wait for Left Mouse Click</tspan></text>
+  <polygon points="270.0,246 400,287.0 270.0,328 140,287.0" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6" />
+<text x="270.0" y="281.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">TryGetMouseCell()</tspan><tspan x="270.0" dy="15.8">valid board cell?</tspan></text>
+  <polygon points="270.0,368 400,409.0 270.0,450 140,409.0" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.6" />
+<text x="270.0" y="403.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Own unit on</tspan><tspan x="270.0" dy="15.8">this cell?</tspan></text>
+  <rect x="470" y="384" width="195" height="50" rx="0" ry="0" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6" />
+<text x="567.5" y="403.4" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="567.5" dy="0">Ignore Click</tspan><tspan x="567.5" dy="15.8">(No Selection)</tspan></text>
+  <rect x="165" y="490" width="210" height="48" rx="0" ry="0" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" />
+<text x="270.0" y="516.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Select Unit</tspan></text>
+  <rect x="145" y="574" width="250" height="50" fill="#dcfce7" stroke="#15803d" stroke-width="1.6" />
+<line x1="159" y1="574" x2="159" y2="624" stroke="#15803d" stroke-width="1.6" />
+<line x1="381" y1="574" x2="381" y2="624" stroke="#15803d" stroke-width="1.6" />
+<text x="270.0" y="601.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Calculate Walkable Range</tspan></text>
+  <polygon points="163,656 395,656 377,702 145,702" fill="#f3e8ff" stroke="#7e22ce" stroke-width="1.6" />
+<text x="270.0" y="681.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#0f172a"><tspan x="270.0" dy="0">Highlight Reachable Tiles</tspan></text>
+  <rect x="470" y="657" width="195" height="44" rx="22" ry="22" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.6" />
+<text x="567.5" y="681.5" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="13" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="567.5" dy="0">End (Ready to Move)</tspan></text>
+  <!-- edges -->
+  <polyline points="270.0,120.0 270.0,158.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,158.0 264.5,147.0 275.5,147.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="270.0,208.0 270.0,246.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,246.0 264.5,235.0 275.5,235.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="270.0,328.0 270.0,368.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,368.0 264.5,357.0 275.5,357.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="270.0,450.0 270.0,490.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,490.0 264.5,479.0 275.5,479.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="270.0,538.0 270.0,574.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,574.0 264.5,563.0 275.5,563.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="270.0,624.0 270.0,656.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="270.0,656.0 264.5,645.0 275.5,645.0" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="388.0,679.0 470.0,679.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="470.0,679.0 459.0,684.5 459.0,673.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="400.0,287.0 568.0,287.0 568.0,183.0 388.0,183.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="388.0,183.0 399.0,177.5 399.0,188.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="400.0,409.0 470.0,409.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="470.0,409.0 459.0,414.5 459.0,403.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <polyline points="665.0,409.0 692.0,409.0 692.0,183.0 388.0,183.0" fill="none" stroke="#334155" stroke-width="1.6" stroke-linejoin="round" />
+<polygon points="388.0,183.0 399.0,177.5 399.0,188.5" fill="#334155" stroke="#334155" stroke-width="1" />
+  <!-- labels -->
+  <text x="360.0" y="33.2" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="17" font-weight="600" font-style="normal" fill="#0f172a"><tspan x="360.0" dy="0">Flowchart: Turn-Based Board Click Selection</tspan></text>
+  <text x="360.0" y="52.3" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="12" font-weight="400" font-style="normal" fill="#64748b"><tspan x="360.0" dy="0">Standard Flowchart shapes: Terminator, Data I/O, Decision, Process, Predefined Process</tspan></text>
+  <rect x="273.2" y="338.0" width="33.6" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="290.0" y="350.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#15803d"><tspan x="290.0" dy="0">Yes</tspan></text>
+  <rect x="273.2" y="460.0" width="33.6" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="290.0" y="472.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#15803d"><tspan x="290.0" dy="0">Yes</tspan></text>
+  <rect x="414.2" y="262.0" width="141.6" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="485.0" y="274.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#b91c1c"><tspan x="485.0" dy="0">No (Outside board)</tspan></text>
+  <rect x="419.0" y="385.0" width="32.0" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="435.0" y="397.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#b91c1c"><tspan x="435.0" dy="0">No</tspan></text>
+  <rect x="631.0" y="220.0" width="48.0" height="20" rx="4" fill="#ffffff" fill-opacity="0.92" />
+<text x="655.0" y="232.1" text-anchor="middle" font-family="Segoe UI, Microsoft YaHei, Arial, sans-serif" font-size="11" font-weight="600" font-style="normal" fill="#64748b"><tspan x="655.0" dy="0">Retry</tspan></text>
+</svg>
