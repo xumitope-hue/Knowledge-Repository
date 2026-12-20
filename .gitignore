@@ -1,0 +1,19 @@
+# Obsidian 本地窗口布局与缓存（避免每次打开笔记产生无意义改动）
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+
+# Office 临时锁文件
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# 系统与编辑器临时文件
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python 缓存
+__pycache__/
+*.pyc
+*.pyo

@@ -1,0 +1,101 @@
+filters:
+  and:
+    - file.inFolder("GameDesign/05 游戏档案库 - Game Archive/Games")
+    - file.ext == "md"
+
+properties:
+  file.name:
+    displayName: "档案/Archive"
+  title_cn:
+    displayName: "中文名"
+  title_en:
+    displayName: "English"
+  year:
+    displayName: "年份"
+  analysis_status:
+    displayName: "研究状态"
+  focus_tier:
+    displayName: "聚焦等级"
+  dev_cost_tier:
+    displayName: "推测成本量级"
+  L1_玩法引擎:
+    displayName: "L1-玩法引擎"
+  L1_表达与承载:
+    displayName: "L1-表达与承载"
+  L1_题材与包装:
+    displayName: "L1-题材与包装"
+  list_source:
+    displayName: "来源清单"
+
+views:
+  - type: table
+    name: "已精析核心标杆"
+    filters:
+      and:
+        - 'analysis_status == "已精析"'
+    groupBy:
+      property: year
+      direction: DESC
+    order:
+      - file.name
+      - year
+      - L1_玩法引擎
+      - L1_表达与承载
+      - L1_题材与包装
+      - dev_cost_tier
+
+  - type: table
+    name: "核心垂类待深挖"
+    filters:
+      and:
+        - 'analysis_status == "待深挖"'
+    groupBy:
+      property: dev_cost_tier
+      direction: ASC
+    order:
+      - file.name
+      - year
+      - L1_玩法引擎
+      - L1_表达与承载
+      - L1_题材与包装
+
+  - type: table
+    name: "2D俯视×科幻聚焦"
+    filters:
+      and:
+        - 'L1_题材与包装.contains("科幻")'
+        - 'L1_表达与承载.contains("2D俯视角")'
+    groupBy:
+      property: analysis_status
+      direction: DESC
+    order:
+      - file.name
+      - year
+      - analysis_status
+      - L1_玩法引擎
+      - dev_cost_tier
+
+  - type: table
+    name: "按开发成本量级分组"
+    groupBy:
+      property: dev_cost_tier
+      direction: ASC
+    order:
+      - file.name
+      - year
+      - analysis_status
+      - focus_tier
+      - L1_玩法引擎
+      - L1_表达与承载
+
+  - type: table
+    name: "全部游戏总表 (391)"
+    order:
+      - file.name
+      - year
+      - analysis_status
+      - focus_tier
+      - dev_cost_tier
+      - L1_玩法引擎
+      - L1_表达与承载
+      - L1_题材与包装

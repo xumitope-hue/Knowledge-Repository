@@ -1,26 +1,32 @@
 # 仓库指令入口/Repository Instructions
 
-维护本仓库前，先读取同目录的 [[00 知识仓库维护规则 - Knowledge Repository Guidelines|知识仓库维护规则（Knowledge Repository Guidelines）]] 全文，再按其中的组织、命名和引用规则执行当前任务。
+本仓库采用**“根目录通用规范 + 各领域独立 `AGENTS.md`”**两层指令结构，以降低上下文噪音并让各知识领域独立演进。
 
-## AI 权限管理/AI Permissions
+## 必读执行顺序/Mandatory Reading Order
 
-所有接入本仓库的 AI 均须先确认自身身份与对应权限范围；未经用户明确授权，严禁越权修改只读目录或文件。
+1. 维护本仓库前，先读取根目录的 [[00 知识仓库维护规则 - Knowledge Repository Guidelines|知识仓库维护规则（Knowledge Repository Guidelines）]]。
+2. 进入任意具体知识领域操作前，**先读取该文件夹内的 `AGENTS.md`**，遵守该领域的专属定位、示例语言、引用与格式约定。
+3. 完成编辑后，在仓库根目录运行 `python tools/lint_vault.py`，确认 **0 错误**后再交付。
 
-### Codex 权限/Codex Permissions
+## 根目录建库与目录约定/Root-Level Domains and Directory Layout
 
-- **常规可写范围**：允许创建、修改或删除 `Codex output/` 目录内的文件（如 `Codex output/CSharp/`、`Codex output/Unity/`、`Codex output/Crime Expansion 实战/`）。
-- **本次对话授权**：在用户授予此权限的 Codex 对话中，Codex 接手 Gemini 的工作，可在 `Gemini output/` 内创建目录、新建和修改文件。按下文的 Gemini 工作流程，依据仓库维护规则整理和校验 `Codex output/` 中的文件，再写入或更新对应的 Gemini 输出目录。
-- **只读范围**：除适用于当前对话的可写范围和用户明确授权的本次权限登记外，仓库内其余所有文件与目录（如 `AGENTS.md`、`00 知识仓库维护规则 - Knowledge Repository Guidelines.md`、根目录 `CSharp/`、`Unity/`、`Crime Expansion 实战/` 与 `2026-11-30 上轮备份 - Previous Round Backup/`）均为**只读权限**，严禁新建、编辑、移动或删除。
+- 本仓库**不按智能体身份划分写入权限**，也不再使用 `Codex output/`、`Gemini output/` 等中转输出目录。
+- 所有新建的知识领域或实战子库一律直接在仓库根目录建立独立文件夹：
+  - **通用学科/技术领域**：使用简洁的英文 PascalCase（如 `CSharp/`、`Unity/`、`SE/`、`Drawio/`、`ArtDirection/`、`Fashion/`、`GameDesign/`）。
+  - **具体项目实战目录**：使用 `<项目名> 实战/`（如 `Crime Expansion 实战/`、`RunAndSteal 实战/`），与通用学科库解耦。
+- 每个新领域目录必须包含 `00` 目录页与专属 `AGENTS.md`，并同步登记到下表与 [[00 知识库总览 - Knowledge Library Home|知识库总览]]。
+- 全库所有 Obsidian 双链统一从仓库根目录写起，以对应顶层文件夹名开头，禁止使用相对短链或 GitHub `#slug` 页内锚点。
 
-### Gemini 权限/Gemini Permissions
+## 领域提示词注册表/Domain Instructions Registry
 
-- **可写范围**：负责将 Codex 传入 `Codex output/` 的文件修改、校验至完全符合 [[00 知识仓库维护规则 - Knowledge Repository Guidelines|知识仓库维护规则（Knowledge Repository Guidelines）]] 后，写入或更新到 `Gemini output/CSharp/`、`Gemini output/Unity/` 与 `Gemini output/Crime Expansion 实战/` 文件夹（目标子目录不存在时可按需创建）。
-- **只读范围**：除上述 `Gemini output/CSharp/`、`Gemini output/Unity/` 与 `Gemini output/Crime Expansion 实战/` 输出目录外，仓库内其余文件与目录（包括 `Codex output/`、根目录 `CSharp/`、`Unity/` 与 `Crime Expansion 实战/`、`00 知识仓库维护规则 - Knowledge Repository Guidelines.md`、`2026-11-30 上轮备份 - Previous Round Backup/` 及本文件 `AGENTS.md`）未经用户明确指令均为**只读权限**，不得擅自修改、移动或删除。
-
-#### 实战课写作任务/Project Lesson Writing
-
-目前仅在 `Gemini output/Crime Expansion 实战/` 的实战课采用老师带着初学者一起做的口吻。用自然的过渡承接读者刚完成的操作，先说明接下来要解决什么问题，再带着读者动手，交代代码写在哪里、做完怎样验收。按实际编写顺序逐个讲解函数，把各函数的代码和说明放在一起。首次用到下一步才实现的辅助方法时，先简短说明它的用途。比如「好的！刚才我们已经能判断一格能不能走了。接下来我们来看 `FindPath`，就在 `IsWalkable` 下面把这个方法一次写完。」
-
-### 其他 AI 权限/Other AI Permissions
-
-- 未在本节单独授予写权限的其他 AI，对本仓库所有文件与目录默认仅拥有**只读权限**；如需写入，须先由用户明确指定权限范围。
+| 顶层目录 | 类型 | 知识目录入口 | 领域专属指令 |
+| --- | --- | --- | --- |
+| `CSharp/` | 通用编程 | [[CSharp/00 知识目录 - CSharp Topic Index\|C# 知识目录]] | [[CSharp/AGENTS\|CSharp/AGENTS.md]] |
+| `Unity/` | 通用引擎 | [[Unity/00 知识目录 - Unity Topic Index\|Unity 知识目录]] | [[Unity/AGENTS\|Unity/AGENTS.md]] |
+| `SE/` | 软件工程 | [[SE/00 知识目录 - Software Engineering Topic Index\|软件工程目录]] | [[SE/AGENTS\|SE/AGENTS.md]] |
+| `Drawio/` | 制图建模 | [[Drawio/00 知识目录 - Drawio Diagramming Topic Index\|Draw.io 制图目录]] | [[Drawio/AGENTS\|Drawio/AGENTS.md]] |
+| `ArtDirection/` | 美术指导 | [[ArtDirection/00 知识目录 - Art Direction Topic Index\|美术指导目录]] | [[ArtDirection/AGENTS\|ArtDirection/AGENTS.md]] |
+| `Fashion/` | 服装基础 | [[Fashion/00 知识目录 - Fashion Topic Index\|服装基础目录]] | [[Fashion/AGENTS\|Fashion/AGENTS.md]] |
+| `GameDesign/` | 垂类策划 | [[GameDesign/00 知识目录 - Game Design Topic Index\|游戏设计目录]] | [[GameDesign/AGENTS\|GameDesign/AGENTS.md]] |
+| `Crime Expansion 实战/` | 项目实战 | [[Crime Expansion 实战/00 实战目录 - Crime Expansion Lessons Index\|Crime Expansion 实战目录]] | [[Crime Expansion 实战/AGENTS\|Crime Expansion 实战/AGENTS.md]] |
+| `RunAndSteal 实战/` | 项目实战 | [[RunAndSteal 实战/00 实战目录 - RunAndSteal Practical Index\|RunAndSteal 实战目录]] | [[RunAndSteal 实战/AGENTS\|RunAndSteal 实战/AGENTS.md]] |

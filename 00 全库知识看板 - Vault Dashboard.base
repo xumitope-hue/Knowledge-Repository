@@ -1,0 +1,82 @@
+filters:
+  and:
+    - file.ext == "md"
+    - "domain != null"
+    - not:
+        - file.inFolder("GameDesign/05 游戏档案库 - Game Archive/Games")
+
+properties:
+  file.name:
+    displayName: "笔记/Note"
+  domain:
+    displayName: "所属领域"
+  type:
+    displayName: "类型"
+  status:
+    displayName: "状态"
+  tags:
+    displayName: "标签"
+
+views:
+  - type: table
+    name: "全库总览（按领域分组）"
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - tags
+
+  - type: table
+    name: "各领域目录页 (Index)"
+    filters:
+      and:
+        - 'type == "index"'
+    order:
+      - domain
+      - file.name
+      - status
+      - tags
+
+  - type: table
+    name: "项目实战课 (Lessons)"
+    filters:
+      and:
+        - 'type == "lesson"'
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - file.name
+      - status
+      - tags
+
+  - type: table
+    name: "杂谈与案例研究 (Misc & Study)"
+    filters:
+      or:
+        - 'type == "misc"'
+        - 'type == "study"'
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - tags
+
+  - type: table
+    name: "待完善/草稿 (Non-Done)"
+    filters:
+      and:
+        - 'status != "done"'
+    groupBy:
+      property: domain
+      direction: ASC
+    order:
+      - file.name
+      - type
+      - status
+      - tags
