@@ -12,7 +12,7 @@
 
 - 本仓库**不按智能体身份划分写入权限**，也不再使用 `Codex output/`、`Gemini output/` 等中转输出目录。
 - 所有新建的知识领域或实战子库一律直接在仓库根目录建立独立文件夹：
-  - **通用学科/技术领域**：使用简洁的英文 PascalCase（如 `CSharp/`、`Unity/`、`SE/`、`Drawio/`、`ArtDirection/`、`Fashion/`、`GameDesign/`）。
+  - **通用学科/技术领域**：使用简洁的英文 PascalCase（如 `CSharp/`、`Unity/`、`SE/`、`Drawio/`、`ArtDirection/`、`Fashion/`、`GameDesign/`、`Operations/`）。
   - **具体项目实战目录**：使用 `<项目名> 实战/`（如 `Crime Expansion 实战/`、`RunAndSteal 实战/`），与通用学科库解耦。
 - 每个新领域目录必须包含 `00` 目录页与专属 `AGENTS.md`，并同步登记到下表与 [[00 知识库总览 - Knowledge Library Home|知识库总览]]。
 - 全库所有 Obsidian 双链统一从仓库根目录写起，以对应顶层文件夹名开头，禁止使用相对短链或 GitHub `#slug` 页内锚点。
@@ -28,5 +28,6 @@
 | `ArtDirection/` | 美术指导 | [[ArtDirection/00 知识目录 - Art Direction Topic Index\|美术指导目录]] | [[ArtDirection/AGENTS\|ArtDirection/AGENTS.md]] |
 | `Fashion/` | 服装基础 | [[Fashion/00 知识目录 - Fashion Topic Index\|服装基础目录]] | [[Fashion/AGENTS\|Fashion/AGENTS.md]] |
 | `GameDesign/` | 垂类策划 | [[GameDesign/00 知识目录 - Game Design Topic Index\|游戏设计目录]] | [[GameDesign/AGENTS\|GameDesign/AGENTS.md]] |
+| `Operations/` | 运营认知 | [[Operations/00 知识目录 - Operations Topic Index\|运营认知目录]] | [[Operations/AGENTS\|Operations/AGENTS.md]] |
 | `Crime Expansion 实战/` | 项目实战 | [[Crime Expansion 实战/00 实战目录 - Crime Expansion Lessons Index\|Crime Expansion 实战目录]] | [[Crime Expansion 实战/AGENTS\|Crime Expansion 实战/AGENTS.md]] |
 | `RunAndSteal 实战/` | 项目实战 | [[RunAndSteal 实战/00 实战目录 - RunAndSteal Practical Index\|RunAndSteal 实战目录]] | [[RunAndSteal 实战/AGENTS\|RunAndSteal 实战/AGENTS.md]] |

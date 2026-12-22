@@ -12,6 +12,7 @@
 ```mermaid
 flowchart LR
     GD["GameDesign<br/>玩法引擎 · 表达承载 · 科幻包装"]
+    OP["Operations<br/>增长指标 · 小游戏与短剧出海商业化"]
     AD["ArtDirection<br/>视觉文法 · 科幻工业 · UI与手感"]
     FA["Fashion<br/>现实衣物结构 · 版型 · 面料工艺"]
     SE["SE<br/>软件工程 · UML · 架构与模式"]
@@ -31,6 +32,7 @@ flowchart LR
     CS --> CE
     UN --> CE
     GD --> RS
+    GD <--> OP
     AD --> RS
 ```
 
@@ -58,7 +60,13 @@ flowchart LR
 | **`05 游戏档案库`** | 391 款单机游戏原子卡片（45 已精析 / 154 核心待深挖 / 192 跨界占位） | [[GameDesign/05 游戏档案库 - Game Archive/Games.base\|Games.base 动态视图]] · [[GameDesign/05 游戏档案库 - Game Archive/01 游戏总目录 - Complete Game Directory\|游戏总目录]] | — |
 | **`07 设计圣经`** | 跨时代不过时的第一性原理（17 条）与高频反模式避坑清单（14 条） | [[GameDesign/07 设计圣经与反模式 - Design Bible and Anti-Patterns/01 垂类游戏设计圣经：跨时代不过时的第一性原理 - Timeless Vertical Design Principles\|垂类设计圣经]] · [[GameDesign/07 设计圣经与反模式 - Design Bible and Anti-Patterns/02 垂类高频反模式与三层组合避坑清单 - Vertical Anti-Patterns and Combination Pitfalls\|反模式清单]] | — |
 
-## 四、具体项目实战/Project Practical Tracks
+## 四、运营与商业化认知/Operations and Monetization
+
+| 领域 | 定位 | 知识目录 | 领域规则 |
+| --- | --- | --- | --- |
+| **`Operations/`** | 增长模型、流量/留存/ROI 指标词典、数据诊断、小游戏与短剧出海实战拆解（12 篇） | [[Operations/00 知识目录 - Operations Topic Index\|运营认知知识目录]] | [[Operations/AGENTS\|Operations/AGENTS.md]] |
+
+## 五、具体项目实战/Project Practical Tracks
 
 | 项目目录 | 定位 | 实战目录 | 领域规则 |
 | --- | --- | --- | --- |
